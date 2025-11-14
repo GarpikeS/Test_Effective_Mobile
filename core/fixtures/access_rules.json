@@ -1,0 +1,15 @@
+[
+    {
+        "model": "core.accessrolerule",
+        "pk": 1,
+        "fields": {
+            "role": 1,
+            "business_element": 1,
+            "can_read": true,
+            "can_create": true,
+            "can_update": true,
+            "can_delete": true,
+            "own_only": false
+        }
+    }
+]
